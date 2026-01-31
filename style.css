@@ -1,0 +1,35 @@
+/* Deixando o visual escuro e sério igual ao de ontem */
+body {
+    background-color: #1b1b2f;
+    color: #ffffff;
+    font-family: sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+/* Estilizando a caixa de texto onde o usuário digita */
+input {
+    padding: 12px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Criando a nossa "Barra de Força" */
+#barra-forca {
+    height: 10px;
+    width: 0%; /* Ela começa com tamanho zero */
+    background-color: #555; /* Cor cinza inicial */
+    margin: 0 auto;
+    border-radius: 5px;
+    transition: 0.5s; /* Para a barra crescer suavemente */
+    max-width: 275px;
+}
+
+/* Texto que explica o resultado */
+#texto-resultado {
+    font-weight: bold;
+    margin-top: 10px;
+}
